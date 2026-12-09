@@ -1,0 +1,34 @@
+{
+ "model": "unsloth/Llama-3.2-3B-Instruct",
+ "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+ "abl_n": 3000,
+ "domains": {
+  "PURE": {
+   "pool": 360,
+   "test": 360,
+   "k": 10
+  },
+  "Issues": {
+   "pool": 500,
+   "test": 185,
+   "k": 10
+  }
+ },
+ "defs": {
+  "Availability": "when and how reliably the system must be available to users (uptime)",
+  "Fault tolerance": "the ability to keep working or recover when failures or errors occur",
+  "Legal": "compliance with laws, regulations, standards, contracts or licences",
+  "Look and feel": "the appearance, style and visual design of the user interface",
+  "Maintainability": "how easily the system can be modified, updated, corrected or extended",
+  "Operational": "the operating environment, platforms and conditions in which the system must run",
+  "Performance": "speed, response time, throughput and capacity of the system",
+  "Scalability": "the ability to handle growth in users, data or workload",
+  "Security": "protection against unauthorised access, and protection of data and privacy",
+  "Usability": "how easy the system is to learn and use for its users",
+  "Portability": "the ease of moving or running the system on different platforms, devices, browsers or environments",
+  "Functional": "describes what the system should do: a function, behaviour, feature or service it must provide",
+  "Non-functional": "describes how well the system must work or a constraint on it: a quality such as performance, security, usability or reliability, or a legal or operational constraint",
+  "Non-security": "is not about security; it describes other functionality or quality aspects of the system"
+ },
+ "data_commit": "quality-attributes/datasets@e9cb230"
+}

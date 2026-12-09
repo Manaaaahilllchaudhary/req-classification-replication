@@ -1,0 +1,141 @@
+text,label,pseudo,conf
+Scalable Node.js application architecture,Scalability,Scalability,0.999982
+CKAN - Scalability,Scalability,Scalability,0.999981
+Scalability for large applications,Scalability,Scalability,0.999969
+Scalable way to search for (similar) strings in a database,Scalability,Scalability,0.999953
+Scalable imtermediate data storage system with php daemon and nonblocking fopen,Scalability,Scalability,0.999928
+Scalable multi threaded String object in Java,Scalability,Scalability,0.999916
+Maintain the aspect ratio of an image with CSS for small screens,Performance,Maintainability,0.999914
+Looking For A Scalable PubSub Solution Or Alternative,Scalability,Scalability,0.99989
+"Creating a ""portable"" .exe (without installer)",Portability,Portability,0.999887
+ASP.NET MVC GIS based application Scalability,Scalability,Scalability,0.999884
+Scalability in shared multi-tenant MySQL database,Scalability,Scalability,0.999874
+Scalable WCF Web Service,Scalability,Scalability,0.99986
+How to ensure the security while implementing OAuth 3 legged authentication process of Twitter?,Security,Security,0.999844
+Scalability on the web,Scalability,Scalability,0.999794
+Maintainability Index,Maintainability,Maintainability,0.999768
+Scalability advice for large game site,Scalability,Scalability,0.999742
+Scalability of MySQL on Azure,Scalability,Scalability,0.999702
+Scalability of Oracle Forms,Scalability,Scalability,0.999617
+"Securing keys, passwords in a Python application",Security,Security,0.999583
+Difference in terms of security when using Hosted UI vs Amplify Pre-built UI component when using Amazon Cognito User pool as identity provider?,Security,Security,0.999544
+Wondering about security with MongoDB with Firebase and Flutter,Security,Security,0.999519
+Scalability implications of converting stateless session beans to POJOs,Scalability,Scalability,0.999516
+Concurrent access to Java Maps not using ConcurrentHashMap for Scalability purpose,Scalability,Scalability,0.999447
+Scalable and best way to get notifications not read count and mentions of a chat,Performance,Scalability,0.999321
+Scalability of Solr and ElasticSearch: fields of 5000 values,Scalability,Scalability,0.99912
+Portability of binary serialization of double/float type in C++,Portability,Portability,0.999061
+Portability of a C code,Portability,Portability,0.998979
+Program portability,Portability,Portability,0.99881
+Create a database for scalability,Scalability,Scalability,0.998785
+Securing an IoT device along with TLS,Security,Security,0.998765
+Portability of VTK applications,Portability,Portability,0.99846
+Design and Implementation of scalable services,Scalability,Scalability,0.998384
+Portability among mobile platforms,Portability,Portability,0.99838
+Portably determining whether string is castable to integer,Portability,Portability,0.998161
+"What particular practices, designs, languages/features enable very easy to maintain code?",Maintainability,Maintainability,0.99804
+How do I design my GL application for portability?,Portability,Portability,0.998039
+Is there something about security I should be worried by using parser.evaluate() from math.js?,Security,Security,0.998
+How to make this object more maintainable?,Maintainability,Maintainability,0.997878
+Securing RabbitMQ messages,Security,Security,0.997503
+Security concern on login system,Security,Security,0.997212
+Secondary Replica SQL Server(Availability Groups ),Availability,Availability,0.996394
+How can i secure my api endpoint when there is no users registration,Security,Security,0.996
+Credentials Passed as Plain Text by Git Proxy Setting - Security Risk Question,Security,Security,0.995969
+Is this a secure way of connecting to an SQL server?,Security,Security,0.995758
+Security concerns with user defined postgres jsonb queries in Django,Security,Security,0.995721
+security considerations when using (end-user-defined) JavaScript code inside Java,Security,Security,0.995484
+C++ std::move assignment from scratch - low maintainability,Maintainability,Maintainability,0.994791
+How to establish secure communication between SPIFFE SPIRE agent and server?,Security,Security,0.994497
+Maintaining two versions of the same framework and application,Maintainability,Maintainability,0.994473
+How can I improve performance of this React Native code?,Performance,Performance,0.994259
+how to make webpack / react and electron work in secure context?,Security,Security,0.993289
+safe and secure HTTPCookie storage in ASP.NET MVC C# application,Security,Security,0.993066
+"Are there security risks in browser-based dirty cloning (making a new script element, then updating its .text based on function/class.toString())?",Security,Security,0.993039
+Is it secure to put the Azure Cosmos DB for Mongo-DB-API connection string in a Xamarin App? [closed],Security,Security,0.992675
+Security Concerns : Accessing Firebase Storage files with a public Url,Security,Security,0.992566
+How can I securely access and store a master security key that is being used in an active python file?,Security,Security,0.992396
+Avalability in Microservices architecture,Availability,Availability,0.990726
+Porting to which gaming platforms? [closed],Portability,Portability,0.989641
+How to improve this JavaScript code to make it more portable?,Portability,Portability,0.988977
+How do you evaluate code maintainability of HTML5 vs. Silverlight,Maintainability,Maintainability,0.988528
+Portability of Array.prototype.* on array like objects or ever native/host objects,Portability,Portability,0.988179
+Port vulnerability scanner not catching http banner,Security,Portability,0.987864
+Unit Tests maintainability and factories,Maintainability,Maintainability,0.986786
+Improving performance of Trace Dependents script in Google Apps Script,Performance,Performance,0.98631
+How to test that Availability set is working in Azure?,Availability,Availability,0.984508
+Portable VFS library C++,Portability,Portability,0.984186
+How can I most portably download via HTTP from a shell script? Can I rely on curl or wget?,Portability,Portability,0.982253
+Standard availability for mongoDB replica set cluster of 3 nodes,Availability,Availability,0.982204
+Which portable tools and libraries are recommended to transcode audio with time stretching/crunching while maintaining meta-information?,Portability,Portability,0.981129
+Fault-tolerant file_get_contents,Fault tolerance,Fault tolerance,0.980566
+Azure Stream Analytics: how to achieve high-availability?,Availability,Availability,0.980514
+Cluster of two different machine with high availability?,Availability,Availability,0.980504
+The portability issue of form definitions in Orbeon Forms,Portability,Portability,0.980232
+Improve performance of slow running spark streaming process that uses micro-batching,Performance,Performance,0.979672
+Maintaining product for Android + iPhone,Portability,Maintainability,0.979663
+Solution for eclipse project portability?,Portability,Portability,0.978731
+What contraints should I be aware of to maximize portability of Mono code?,Portability,Portability,0.978224
+Portable application with a database,Portability,Portability,0.977526
+Portability vs Platform Independent,Portability,Portability,0.97738
+Design a high available API service with database backend on AWS,Availability,Availability,0.976194
+Improve Reading performance of large JSON File,Performance,Performance,0.97372
+Currently facing issue of very low performance in react application,Performance,Performance,0.972265
+Can RabbitMQ clustering actually be used to support high availability?,Availability,Availability,0.971531
+High availability in web application with Spring boot,Availability,Availability,0.969059
+How can I improve the performance of this brute force code for finding files with the same hash?,Performance,Performance,0.967724
+Improve performance of replacing multiple strings,Performance,Performance,0.966995
+"Maintaining releases/branches in an ""agile"" rhythm? [closed]",Maintainability,Maintainability,0.965227
+How to calculate application availability (SLA),Availability,Availability,0.963982
+Optimize performance on a SLURM cluster,Performance,Performance,0.962699
+Improving the performance of Webgl2 texSubImage2D call with large texture,Performance,Performance,0.962097
+Improving performance of React App with lot of Static files in Public folder,Performance,Performance,0.961715
+Improve performance of converting list of JSON string to Dataframe,Performance,Performance,0.961507
+"This script is too slow, any way to improve its performance?",Performance,Performance,0.960836
+How can I maintain an iOS Framework initially installed via CocoaPods but modified manually later on?,Maintainability,Maintainability,0.959932
+How to improve the performance of multiple left joins in MySQL?,Performance,Performance,0.956457
+"What has a greater performance impact: adding an extra event listener, or needing to query the DOM repeatedly?",Performance,Performance,0.956081
+performance issues,Scalability,Performance,0.955965
+Performance issues with parallel Julia code,Performance,Performance,0.954569
+CrmServiceClient - Performance Issues,Performance,Performance,0.951651
+How do I improve the performance of this matrix search function?,Performance,Performance,0.949888
+how to enhance & increase performance to recyclerView adapter,Performance,Performance,0.948579
+Django API sudden degrade in performance,Performance,Performance,0.947986
+Achieve high availability and failover in Artemis Cluster with shared-store HA policy through JGroups protocol,Availability,Availability,0.945618
+How to design a resilient and highly available service in python?,Availability,Availability,0.944885
+High Availability of Gearman Server,Availability,Availability,0.939643
+How to address availability groups in SQL 2016,Availability,Availability,0.938916
+Is the chord algorithm fault tolerant?,Fault tolerance,Fault tolerance,0.932854
+How to use High Availability in JBOS AS 7?,Availability,Availability,0.927053
+Visual Studio Code Metrics and the Maintainability index of switch case,Maintainability,Maintainability,0.92526
+"How to combine sets of Images, Strings, and Integers, in an easy to maintain format",Maintainability,Maintainability,0.922812
+Can I make a long fish array easier to read and maintain?,Maintainability,Maintainability,0.91976
+Presto Coordinator does not have support for High Availabiltiy,Availability,Availability,0.916455
+Kafka connect-distributed mode fault tolerance not working,Fault tolerance,Fault tolerance,0.903424
+High Availability ASP.NET MVC,Availability,Availability,0.903023
+How to make ZFS high available,Availability,Availability,0.902493
+What type of testing am I performing?,Performance,Availability,0.900718
+"Are services, such as redis or activemq, also highly available?",Availability,Availability,0.898773
+Tracking Maintainability index (MI) in Java,Maintainability,Maintainability,0.895928
+How to maintain http sessions in an API deployed in Kubernetes?,Scalability,Maintainability,0.851506
+Memcached Fault-Tolerance and failover property,Fault tolerance,Fault tolerance,0.844803
+LDAP Fault-tolerance configuration (e.g SunOne),Fault tolerance,Fault tolerance,0.800599
+AWS region wise Fault tolerance,Fault tolerance,Fault tolerance,0.796275
+Spark 2.4.0 Structured Streaming Fault Tolerance from Kafka,Fault tolerance,Fault tolerance,0.7182
+Error Keepalived - FAULT state,Availability,Fault tolerance,0.687413
+Tune a GAM model with a for loop,Performance,Maintainability,0.615203
+Immutable way to handle the state in scala,Scalability,Maintainability,0.584979
+service postgresql stop hangs when database mounted on unresponsive filesystem - cause ha failover to hang,Availability,Fault tolerance,0.570817
+Simpler code to create a cell array of char type with the same prefix + sequential indices?,Performance,Maintainability,0.548743
+Are integer value of view IDs are always constant in android?,Performance,Maintainability,0.544951
+CAP Theorem - Partition Tolerance means Nodes down or Network down?,Availability,Fault tolerance,0.529557
+JMeter pressure sometimes can not stop the thread,Performance,Fault tolerance,0.515496
+Microprofile Fault Tolerance Unit Test,Fault tolerance,Fault tolerance,0.480671
+VMware Fault Tolerance possible Tests,Fault tolerance,Fault tolerance,0.470092
+Can GraphQL break SQL Server when attempting queries with 1 to very high number JOINs? What issues can arise from such JOINs?,Performance,Fault tolerance,0.469796
+"Titan/Cassandra read scalability, random servers going down or dropping messages",Scalability,Fault tolerance,0.41167
+Netty Eventloop blocked on `keventWait`,Performance,Fault tolerance,0.405586
+Nomad spread after client recovery,Availability,Fault tolerance,0.395151
+Unable to Form the HA Hadoop cluster in multihomed Network,Availability,Fault tolerance,0.344809
+Strange behavior while scaling treatments over many CPUs,Scalability,Fault tolerance,0.335148
+Memory capacity saturation and minor page faults,Performance,Fault tolerance,0.32656

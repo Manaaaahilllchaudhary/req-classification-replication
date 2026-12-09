@@ -1,0 +1,7 @@
+task,method,macro_f1_mean,macro_f1_std,n_seeds,base_paper_reported
+FR-NFR,ZS,0.6966,0.0345,5,0.67
+FR-NFR,RAND5,0.6303,0.1804,5,0.61
+FR-NFR,SIM5,0.6593,0.0482,5,
+FR-NFR,SIM-BAL-TFIDF,0.7648,0.0444,5,
+FR-NFR,DEF-ZS,0.7617,0.0181,5,
+FR-NFR,DEF-SIM5,0.6051,0.0213,5,

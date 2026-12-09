@@ -1,0 +1,9 @@
+dataset,bank,size,with_gold_label,purity_all,Availability,Performance,Maintainability,Portability,Scalability,Security,Fault tolerance
+NFR-SO,ABL-SBD (Bank-0),140,140,0.843,0.95,0.95,0.65,0.95,0.95,1.0,0.45
+NFR-SO,"ABL-SBD+ (Bank-2, k=20)",130,130,0.931,1.0,1.0,0.72,1.0,0.95,1.0,0.75
+NFR-SO,ABL-agree,140,140,0.864,1.0,0.95,0.7,1.0,0.95,1.0,0.45
+NFR-SO,ABL-r2-noagree,131,131,0.916,1.0,1.0,0.65,1.0,0.95,1.0,0.73
+NFR-SO,ABL-r3,133,133,0.925,1.0,0.95,0.75,1.0,1.0,1.0,0.69
+NFR-SO,ABL-k5,35,35,0.943,1.0,1.0,1.0,1.0,1.0,1.0,0.6
+NFR-SO,ABL-k10,70,70,0.957,1.0,1.0,0.9,1.0,1.0,1.0,0.8
+NFR-SO,ABL-k40,230,230,0.957,0.97,1.0,0.72,1.0,0.97,1.0,0.75

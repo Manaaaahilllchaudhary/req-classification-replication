@@ -1,0 +1,7 @@
+dataset,bank,size,with_gold_label,purity_all,Availability,Fault tolerance,Maintainability,Performance,Scalability,Security,Usability
+PURE,Bank-0 (SBD),63,63,0.937,0.9,0.33,1.0,1.0,0.9,1.0,1.0
+PURE,Bank-1 (agreement),63,63,0.952,1.0,0.33,1.0,1.0,0.9,1.0,1.0
+PURE,Bank-2 (SBD+),70,70,0.871,1.0,0.2,1.0,1.0,0.9,1.0,1.0
+Issues,Bank-0 (SBD),47,17,0.529,0.5,,,0.8,0.25,1.0,0.33
+Issues,Bank-1 (agreement),35,10,0.6,0.5,,,1.0,0.0,1.0,0.67
+Issues,Bank-2 (SBD+),54,22,0.591,1.0,0.5,,1.0,0.0,0.6,0.83

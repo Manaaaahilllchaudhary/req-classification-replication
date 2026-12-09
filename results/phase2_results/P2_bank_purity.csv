@@ -1,0 +1,4 @@
+bank,size,purity_all,Availability,Performance,Maintainability,Portability,Scalability,Security,Fault tolerance
+Bank-0 (Phase 1 SBD),140,0.843,0.95,0.95,0.65,0.95,0.95,1.0,0.45
+Bank-1 (agreement),140,0.864,1.0,0.95,0.7,1.0,0.95,1.0,0.45
+Bank-2 (SBD+),130,0.931,1.0,1.0,0.72,1.0,0.95,1.0,0.75

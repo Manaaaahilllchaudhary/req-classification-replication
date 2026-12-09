@@ -1,0 +1,7 @@
+model,dataset,method,share_from_PROMISE
+Mistral-7B,NFR-SO,UNION-SBD+,0.324
+Mistral-7B,NFR-SO,SA-SBD+,0.31
+Mistral-7B,PURE,UNION-SBD+,0.673
+Mistral-7B,PURE,SA-SBD+,0.679
+Mistral-7B,Issues,UNION-SBD+,0.168
+Mistral-7B,Issues,SA-SBD+,0.208

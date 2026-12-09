@@ -1,0 +1,131 @@
+text,label,l1,l2,c12,agree,l3,c3
+How to address availability groups in SQL 2016,Availability,Availability,Availability,0.929292,True,Availability,0.999998
+Standard availability for mongoDB replica set cluster of 3 nodes,Availability,Availability,Availability,0.9855235,True,Availability,0.999995
+Secondary Replica SQL Server(Availability Groups ),Availability,Availability,Availability,0.9981249999999999,True,Availability,0.999993
+Avalability in Microservices architecture,Availability,Availability,Availability,0.994692,True,Availability,0.999989
+How to use High Availability in JBOS AS 7?,Availability,Availability,Availability,0.843055,True,Availability,0.999987
+SQL Availability Group Listeners in Windows Azure,Availability,Availability,Availability,0.852128,True,Availability,0.999985
+How to make ZFS high available,Availability,Availability,Availability,0.9232015,True,Availability,0.999981
+Azure: A guide for an availability set for Virtual Machine with a Storage,Availability,Availability,Availability,0.9165749999999999,True,Availability,0.999978
+How would you architect a three-tiered web application to limit downtime?,Availability,Availability,Availability,0.7018645,True,Availability,0.999975
+How to test that Availability set is working in Azure?,Availability,Availability,Availability,0.9832775,True,Availability,0.999973
+High Availability of Gearman Server,Availability,Availability,Availability,0.9613655,True,Availability,0.99996
+Azure Stream Analytics: how to achieve high-availability?,Availability,Availability,Availability,0.9795775,True,Availability,0.999957
+SQL Server linked server and Availability Group,Availability,Availability,Availability,0.488726,True,Availability,0.999951
+How to connect to mirrored SQL Server after failover?,Availability,Availability,Availability,0.6044305,True,Availability,0.999943
+Changes to VMs in Availability Set and Load Balancing,Availability,Availability,Availability,0.49220850000000005,True,Availability,0.999942
+Minimum system requirements for running a Hadoop Cluster with High Availability,Availability,Availability,Availability,0.7716054999999999,True,Availability,0.99991
+Helm Chart available for highly available PostgreSQL on Openshift,Availability,Availability,Availability,0.723983,True,Availability,0.999871
+Website deployed on Azure need Disaster Recovery and High Availability,Availability,Availability,Availability,0.8067955,True,Availability,0.999841
+HA for consul (or any distributed service) on aws in 2 availability zones,Availability,Availability,Availability,0.7532945,True,Availability,0.999826
+High availability in web application with Spring boot,Availability,Availability,Availability,0.982227,True,Availability,0.999824
+My HTML Canvas game is having performance issues,Performance,Performance,Performance,0.962321,True,Performance,0.999997
+How do I improve the performance of this matrix search function?,Performance,Performance,Performance,0.9744515,True,Performance,0.999994
+UIAutomation performance decreasing with application running time,Performance,Performance,Performance,0.849945,True,Performance,0.999991
+performance issues with WPF,Performance,Performance,Performance,0.955193,True,Performance,0.999991
+Performance issues with parallel Julia code,Performance,Performance,Performance,0.9736104999999999,True,Performance,0.999991
+CrmServiceClient - Performance Issues,Performance,Performance,Performance,0.9695,True,Performance,0.99999
+log4j performance on huge treatment batch (10-12h),Performance,Performance,Performance,0.821535,True,Performance,0.99999
+How to improve performance of .loc appending the dataframe in Python?,Performance,Performance,Performance,0.959434,True,Performance,0.99999
+How to improve the performance of Sqlite-Net-Extensions recursive insert feature,Performance,Performance,Performance,0.962168,True,Performance,0.99999
+Tuning my Apache Storm serializer for performance,Performance,Performance,Performance,0.9709185,True,Performance,0.999989
+Nested For loop performance optimization in JAVA,Performance,Performance,Performance,0.9528490000000001,True,Performance,0.999989
+Performance of fpdf image in php7.4,Performance,Performance,Performance,0.8167725,True,Performance,0.999988
+How can I improve the performance of this brute force code for finding files with the same hash?,Performance,Performance,Performance,0.9791235,True,Performance,0.999987
+Performance of Naive String matching Algo,Performance,Performance,Performance,0.870512,True,Performance,0.999986
+Nested Query Search Performance,Performance,Performance,Performance,0.9012415,True,Performance,0.999985
+Python - pandas - find most frequent combination with tie-resolution - performance,Performance,Performance,Performance,0.828661,True,Performance,0.999985
+Can use of many flutter hive box lead to low performace?,Performance,Performance,Performance,0.9243304999999999,True,Performance,0.999985
+How to improve performance of my nested for loop used for python data frame,Performance,Performance,Performance,0.9643755,True,Performance,0.999985
+Performance issues in postgres,Performance,Performance,Performance,0.9622845,True,Performance,0.999984
+Poor performance when migrating from AWS to Azure,Performance,Performance,Performance,0.9489075,True,Performance,0.999984
+Maintainability Index,Maintainability,Maintainability,Maintainability,0.9998104999999999,True,Maintainability,1.0
+How to make this object more maintainable?,Maintainability,Maintainability,Maintainability,0.9988490000000001,True,Maintainability,1.0
+Tracking Maintainability index (MI) in Java,Maintainability,Maintainability,Maintainability,0.9145585,True,Maintainability,0.999999
+C++ std::move assignment from scratch - low maintainability,Maintainability,Maintainability,Maintainability,0.9941125,True,Maintainability,0.999999
+How can I maintain an iOS Framework initially installed via CocoaPods but modified manually later on?,Maintainability,Maintainability,Maintainability,0.959173,True,Maintainability,0.999995
+Unit Tests maintainability and factories,Maintainability,Maintainability,Maintainability,0.98662,True,Maintainability,0.999971
+Can I make a long fish array easier to read and maintain?,Maintainability,Maintainability,Maintainability,0.924798,True,Maintainability,0.999969
+"What particular practices, designs, languages/features enable very easy to maintain code?",Maintainability,Maintainability,Maintainability,0.9981955,True,Maintainability,0.999866
+Visual Studio Code Metrics and the Maintainability index of switch case,Maintainability,Maintainability,Maintainability,0.9074015,True,Maintainability,0.999833
+Maintain the aspect ratio of an image with CSS for small screens,Performance,Maintainability,Maintainability,0.9992304999999999,True,Maintainability,0.998908
+"How to combine sets of Images, Strings, and Integers, in an easy to maintain format",Maintainability,Maintainability,Maintainability,0.8303959999999999,True,Maintainability,0.998036
+Why I have to redefine data stucture twice? should I?,Scalability,Maintainability,Maintainability,0.3320345,True,Maintainability,0.995851
+Project Euler - Problem 3: How to make my Sieve of Eratosthenes implementation work properly?,Performance,Maintainability,Maintainability,0.4735385,True,Maintainability,0.994933
+"Maintaining releases/branches in an ""agile"" rhythm? [closed]",Maintainability,Maintainability,Maintainability,0.9759709999999999,True,Maintainability,0.994609
+Maintaining product for Android + iPhone,Portability,Maintainability,Maintainability,0.9669595,True,Maintainability,0.987058
+Maintaining two versions of the same framework and application,Maintainability,Maintainability,Maintainability,0.995555,True,Maintainability,0.984615
+How do you evaluate code maintainability of HTML5 vs. Silverlight,Maintainability,Maintainability,Maintainability,0.992345,True,Maintainability,0.970664
+Is it possible to reduce the number of lines without breaking the logic?,Performance,Maintainability,Maintainability,0.3847155,True,Maintainability,0.799714
+How do I design my GL application for portability?,Portability,Portability,Portability,0.9983040000000001,True,Portability,0.999999
+How to add and use a resource in C99 project with CMake that is portable?,Portability,Portability,Portability,0.958062,True,Portability,0.999998
+Which portable tools and libraries are recommended to transcode audio with time stretching/crunching while maintaining meta-information?,Portability,Portability,Portability,0.9600135000000001,True,Portability,0.999998
+Bit fields portability in a shared library,Portability,Portability,Portability,0.645716,True,Portability,0.999996
+Compiling C++ source for maximum portability,Portability,Portability,Portability,0.9563429999999999,True,Portability,0.999994
+Qt portable project folder,Portability,Portability,Portability,0.9313585,True,Portability,0.999993
+C++ .a: what affects portability across distros?,Portability,Portability,Portability,0.9707865,True,Portability,0.999991
+java portable app with derby database,Portability,Portability,Portability,0.9509095,True,Portability,0.99999
+What should be included in an Architecture checklist that aims for technology independence or portability?,Portability,Portability,Portability,0.9585585,True,Portability,0.99999
+Portable regular expression library for Lua?,Portability,Portability,Portability,0.9656445,True,Portability,0.999987
+The portability issue of form definitions in Orbeon Forms,Portability,Portability,Portability,0.984884,True,Portability,0.999987
+Portable application: s3 and Google cloud storage,Portability,Portability,Portability,0.9357155,True,Portability,0.999986
+Program portability,Portability,Portability,Portability,0.9980955,True,Portability,0.999983
+How can I most portably download via HTTP from a shell script? Can I rely on curl or wget?,Portability,Portability,Portability,0.989291,True,Portability,0.999983
+Portable python package to other platform?,Portability,Portability,Portability,0.9766414999999999,True,Portability,0.999982
+Portability of VTK applications,Portability,Portability,Portability,0.9966185000000001,True,Portability,0.999979
+Solution for eclipse project portability?,Portability,Portability,Portability,0.9822955,True,Portability,0.999974
+Portable C binary serialization primitives,Portability,Portability,Portability,0.9395100000000001,True,Portability,0.999973
+Portable solution to loop through a directory recursively in bash 3.2,Portability,Portability,Portability,0.7417735,True,Portability,0.999968
+"Creating a ""portable"" .exe (without installer)",Portability,Portability,Portability,0.9996244999999999,True,Portability,0.999966
+Concurrent access to Java Maps not using ConcurrentHashMap for Scalability purpose,Scalability,Scalability,Scalability,0.9996145,True,Scalability,1.0
+CKAN - Scalability,Scalability,Scalability,Scalability,0.9999895000000001,True,Scalability,1.0
+DB4O scalability,Scalability,Scalability,Scalability,0.9855535,True,Scalability,0.999999
+How to design a scalable twitter like service?,Scalability,Scalability,Scalability,0.992266,True,Scalability,0.999998
+How do I scale my Scala REST application that uses Akka?,Scalability,Scalability,Scalability,0.9951935000000001,True,Scalability,0.999998
+Looking For A Scalable PubSub Solution Or Alternative,Scalability,Scalability,Scalability,0.999941,True,Scalability,0.999998
+How to scale my chat application?,Scalability,Scalability,Scalability,0.987167,True,Scalability,0.999998
+setting up mongodb for sharding/scalability?,Scalability,Scalability,Scalability,0.9956985,True,Scalability,0.999997
+Implement well scalable MMORPG with Scala? [closed],Scalability,Scalability,Scalability,0.989603,True,Scalability,0.999997
+Scalability for large applications,Scalability,Scalability,Scalability,0.9999835,True,Scalability,0.999997
+How do you rewrite/recode a website to be scalable? [closed],Scalability,Scalability,Scalability,0.9471295,True,Scalability,0.999996
+Testing Pubnub + WebRTC Scalability,Scalability,Scalability,Scalability,0.967099,True,Scalability,0.999996
+How scalable are Emacs Client-Server-Applications?,Scalability,Scalability,Scalability,0.9565055,True,Scalability,0.999995
+How to implement a scalable 3D Poisson red/black solver using OpenMP,Performance,Scalability,Scalability,0.9946775000000001,True,Scalability,0.999995
+How scalable is distributed Erlang?,Scalability,Scalability,Scalability,0.983163,True,Scalability,0.999995
+Scalability of Oracle Forms,Scalability,Scalability,Scalability,0.9998024999999999,True,Scalability,0.999995
+Kafka + Spark scalability,Scalability,Scalability,Scalability,0.995649,True,Scalability,0.999995
+Scalability advice for large game site,Scalability,Scalability,Scalability,0.9998675,True,Scalability,0.999994
+Scability of Ruby-PHP-Python on Cassandra/Hadoop on 500M+ users,Scalability,Scalability,Scalability,0.9943660000000001,True,Scalability,0.999993
+Scaling cron architecture with kubernetes,Scalability,Scalability,Scalability,0.981415,True,Scalability,0.999993
+Security concern on login system,Security,Security,Security,0.9959199999999999,True,Security,0.999997
+Online shop shopping cart security,Security,Security,Security,0.988939,True,Security,0.999996
+Security issue related to token saved in browser cookie in Identity Server 4,Security,Security,Security,0.9746140000000001,True,Security,0.999995
+How to store the Id of a User securely?,Security,Security,Security,0.9497065,True,Security,0.999995
+Security of signing keys shared between token issuers for the same application,Security,Security,Security,0.9605205,True,Security,0.999995
+Security implications of userinfo in URL for java.net.HttpURLConnection,Security,Security,Security,0.9906385,True,Security,0.999995
+Security Concerns : Accessing Firebase Storage files with a public Url,Security,Security,Security,0.9877549999999999,True,Security,0.999994
+Credentials Passed as Plain Text by Git Proxy Setting - Security Risk Question,Security,Security,Security,0.9977575000000001,True,Security,0.999993
+is angular guard a secure way to protect an application from unauthorized actions?,Security,Security,Security,0.956845,True,Security,0.999993
+How dangling reference can compromise security?,Security,Security,Security,0.9517115,True,Security,0.999989
+hazelcast 4.x open source security [closed],Security,Security,Security,0.932102,True,Security,0.999988
+ApiPlatform - implement security authorization on subresource route,Security,Security,Security,0.8744125,True,Security,0.999986
+"How to create ""secure"" link(identifier)?",Security,Security,Security,0.9698279999999999,True,Security,0.999985
+How safe is using CURL to do SFTP file transfer of sensitive files?,Security,Security,Security,0.9840795,True,Security,0.999985
+Is it secure to store Azure AD user object id in Cosmos?,Security,Security,Security,0.9878024999999999,True,Security,0.999985
+Is running flask in the default server safe (security-wise)?,Security,Security,Security,0.9860105,True,Security,0.999984
+Security concerns with user defined postgres jsonb queries in Django,Security,Security,Security,0.996866,True,Security,0.999983
+how to make webpack / react and electron work in secure context?,Security,Security,Security,0.990761,True,Security,0.999983
+MySQL Remote connectivity Security,Security,Security,Security,0.96213,True,Security,0.999982
+What security measures should i take when getting code input from the user and running it like Codepen?,Security,Security,Security,0.994002,True,Security,0.999981
+VMware Fault Tolerance possible Tests,Fault tolerance,Fault tolerance,Fault tolerance,0.55484,True,Fault tolerance,0.998013
+Is the chord algorithm fault tolerant?,Fault tolerance,Fault tolerance,Fault tolerance,0.9212855,True,Fault tolerance,0.997757
+Error Keepalived - FAULT state,Availability,Fault tolerance,Fault tolerance,0.8405005000000001,True,Fault tolerance,0.993057
+Kafka connect-distributed mode fault tolerance not working,Fault tolerance,Fault tolerance,Fault tolerance,0.936267,True,Fault tolerance,0.992164
+CAP Theorem - Partition Tolerance means Nodes down or Network down?,Availability,Fault tolerance,Fault tolerance,0.531178,True,Fault tolerance,0.97996
+Fault-tolerant file_get_contents,Fault tolerance,Fault tolerance,Fault tolerance,0.9477260000000001,True,Fault tolerance,0.96948
+Memcached Fault-Tolerance and failover property,Fault tolerance,Fault tolerance,Fault tolerance,0.889328,True,Fault tolerance,0.913573
+AWS region wise Fault tolerance,Fault tolerance,Fault tolerance,Fault tolerance,0.8658144999999999,True,Fault tolerance,0.871239
+Spark 2.4.0 Structured Streaming Fault Tolerance from Kafka,Fault tolerance,Fault tolerance,Fault tolerance,0.793927,True,Fault tolerance,0.841322
+LDAP Fault-tolerance configuration (e.g SunOne),Fault tolerance,Fault tolerance,Fault tolerance,0.8685075,True,Fault tolerance,0.826185
+Netty Eventloop blocked on `keventWait`,Performance,Fault tolerance,Fault tolerance,0.508363,True,Fault tolerance,0.592223
+Microprofile Fault Tolerance Unit Test,Fault tolerance,Fault tolerance,Fault tolerance,0.7040190000000001,True,Fault tolerance,0.506883

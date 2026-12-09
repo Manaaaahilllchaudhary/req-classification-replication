@@ -1,0 +1,10 @@
+task,method,macro_f1_mean,macro_f1_std,n_seeds,base_paper_reported
+Sec,ZS,0.5415,0.061,5,0.58
+Sec,RAND1,0.6708,0.0948,5,0.65
+Sec,RAND3,0.5988,0.1874,5,0.43
+Sec,RAND5,0.7048,0.1182,5,0.48
+Sec,SIM3,0.7244,0.0379,5,
+Sec,SIM5,0.73,0.0738,5,
+Sec,SIM-BAL,0.7283,0.0818,5,
+Sec,SIM-BAL-TFIDF,0.7319,0.1052,5,
+Sec,"ENS(SIM3,SIM5,SIM-BAL-TFIDF)",0.7495,0.0659,5,

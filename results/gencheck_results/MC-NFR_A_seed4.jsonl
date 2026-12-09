@@ -1,0 +1,185 @@
+{"m": "ZS", "g": 10, "out": "Look and feel", "pred": "Look and feel"}
+{"m": "ZS", "g": 246, "out": "Security", "pred": "Security"}
+{"m": "ZS", "g": 257, "out": "Usability", "pred": "Usability"}
+{"m": "ZS", "g": 56, "out": "Operational", "pred": "Operational"}
+{"m": "ZS", "g": 55, "out": "Availability", "pred": "Availability"}
+{"m": "ZS", "g": 236, "out": "Availability", "pred": "Availability"}
+{"m": "ZS", "g": 279, "out": "Availability", "pred": "Availability"}
+{"m": "ZS", "g": 147, "out": "Usability", "pred": "Usability"}
+{"m": "ZS", "g": 135, "out": "Security", "pred": "Security"}
+{"m": "ZS", "g": 92, "out": "Security", "pred": "Security"}
+{"m": "ZS", "g": 36, "out": "Usability", "pred": "Usability"}
+{"m": "ZS", "g": 240, "out": "Usability", "pred": "Usability"}
+{"m": "ZS", "g": 268, "out": "Operational", "pred": "Operational"}
+{"m": "ZS", "g": 244, "out": "Availability", "pred": "Availability"}
+{"m": "ZS", "g": 88, "out": "Usability", "pred": "Usability"}
+{"m": "ZS", "g": 207, "out": "Usability", "pred": "Usability"}
+{"m": "ZS", "g": 265, "out": "Performance", "pred": "Performance"}
+{"m": "ZS", "g": 19, "out": "Performance", "pred": "Performance"}
+{"m": "ZS", "g": 212, "out": "Usability", "pred": "Usability"}
+{"m": "ZS", "g": 225, "out": "Scalability", "pred": "Scalability"}
+{"m": "ZS", "g": 68, "out": "Security", "pred": "Security"}
+{"m": "ZS", "g": 344, "out": "Look and feel", "pred": "Look and feel"}
+{"m": "ZS", "g": 30, "out": "Scalability", "pred": "Scalability"}
+{"m": "ZS", "g": 83, "out": "Availability", "pred": "Availability"}
+{"m": "ZS", "g": 358, "out": "Availability", "pred": "Availability"}
+{"m": "ZS", "g": 75, "out": "Performance", "pred": "Performance"}
+{"m": "ZS", "g": 283, "out": "Usability", "pred": "Usability"}
+{"m": "ZS", "g": 188, "out": "Availability", "pred": "Availability"}
+{"m": "ZS", "g": 301, "out": "Look and feel", "pred": "Look and feel"}
+{"m": "ZS", "g": 6, "out": "Usability", "pred": "Usability"}
+{"m": "ZS", "g": 45, "out": "Performance", "pred": "Performance"}
+{"m": "ZS", "g": 267, "out": "Operational", "pred": "Operational"}
+{"m": "ZS", "g": 315, "out": "Operational", "pred": "Operational"}
+{"m": "ZS", "g": 116, "out": "Availability", "pred": "Availability"}
+{"m": "ZS", "g": 316, "out": "Operational", "pred": "Operational"}
+{"m": "ZS", "g": 178, "out": "Availability", "pred": "Availability"}
+{"m": "RAND1", "g": 10, "out": "Look and feel", "pred": "Look and feel"}
+{"m": "RAND1", "g": 246, "out": "Security", "pred": "Security"}
+{"m": "RAND1", "g": 257, "out": "Usability", "pred": "Usability"}
+{"m": "RAND1", "g": 56, "out": "Operational", "pred": "Operational"}
+{"m": "RAND1", "g": 55, "out": "Operational", "pred": "Operational"}
+{"m": "RAND1", "g": 236, "out": "Operational", "pred": "Operational"}
+{"m": "RAND1", "g": 279, "out": "Availability", "pred": "Availability"}
+{"m": "RAND1", "g": 147, "out": "Look and feel", "pred": "Look and feel"}
+{"m": "RAND1", "g": 135, "out": "Legal", "pred": "Legal"}
+{"m": "RAND1", "g": 92, "out": "Operational", "pred": "Operational"}
+{"m": "RAND1", "g": 36, "out": "Usability", "pred": "Usability"}
+{"m": "RAND1", "g": 240, "out": "Usability", "pred": "Usability"}
+{"m": "RAND1", "g": 268, "out": "Operational", "pred": "Operational"}
+{"m": "RAND1", "g": 244, "out": "Operational", "pred": "Operational"}
+{"m": "RAND1", "g": 88, "out": "Maintainability", "pred": "Maintainability"}
+{"m": "RAND1", "g": 207, "out": "Usability", "pred": "Usability"}
+{"m": "RAND1", "g": 265, "out": "Performance", "pred": "Performance"}
+{"m": "RAND1", "g": 19, "out": "Performance", "pred": "Performance"}
+{"m": "RAND1", "g": 212, "out": "Look and feel", "pred": "Look and feel"}
+{"m": "RAND1", "g": 225, "out": "Scalability", "pred": "Scalability"}
+{"m": "RAND1", "g": 68, "out": "Security", "pred": "Security"}
+{"m": "RAND1", "g": 344, "out": "Look and feel", "pred": "Look and feel"}
+{"m": "RAND1", "g": 30, "out": "Scalability", "pred": "Scalability"}
+{"m": "RAND1", "g": 83, "out": "Security", "pred": "Security"}
+{"m": "RAND1", "g": 358, "out": "Operational", "pred": "Operational"}
+{"m": "RAND1", "g": 75, "out": "Performance", "pred": "Performance"}
+{"m": "RAND1", "g": 283, "out": "Usability", "pred": "Usability"}
+{"m": "RAND1", "g": 188, "out": "Availability", "pred": "Availability"}
+{"m": "ZS", "g": 360, "out": "Operational", "pred": "Operational"}
+{"m": "RAND1", "g": 301, "out": "Look and feel", "pred": "Look and feel"}
+{"m": "RAND1", "g": 6, "out": "Usability", "pred": "Usability"}
+{"m": "RAND1", "g": 45, "out": "Performance", "pred": "Performance"}
+{"m": "RAND1", "g": 267, "out": "Operational", "pred": "Operational"}
+{"m": "RAND1", "g": 315, "out": "Operational", "pred": "Operational"}
+{"m": "RAND1", "g": 116, "out": "Operational", "pred": "Operational"}
+{"m": "RAND1", "g": 316, "out": "Operational", "pred": "Operational"}
+{"m": "RAND1", "g": 178, "out": "Fault tolerance", "pred": "Fault tolerance"}
+{"m": "RAND3", "g": 10, "out": "Look and feel", "pred": "Look and feel"}
+{"m": "RAND3", "g": 246, "out": "Security", "pred": "Security"}
+{"m": "RAND3", "g": 257, "out": "Usability", "pred": "Usability"}
+{"m": "RAND3", "g": 56, "out": "Operational", "pred": "Operational"}
+{"m": "RAND3", "g": 55, "out": "Availability", "pred": "Availability"}
+{"m": "RAND3", "g": 236, "out": "Availability", "pred": "Availability"}
+{"m": "RAND3", "g": 279, "out": "Availability", "pred": "Availability"}
+{"m": "RAND3", "g": 147, "out": "Usability", "pred": "Usability"}
+{"m": "RAND3", "g": 135, "out": "Security", "pred": "Security"}
+{"m": "RAND3", "g": 92, "out": "Security", "pred": "Security"}
+{"m": "RAND3", "g": 36, "out": "Usability", "pred": "Usability"}
+{"m": "RAND3", "g": 240, "out": "Usability", "pred": "Usability"}
+{"m": "RAND3", "g": 268, "out": "Operational", "pred": "Operational"}
+{"m": "RAND3", "g": 244, "out": "Availability", "pred": "Availability"}
+{"m": "RAND3", "g": 88, "out": "Usability", "pred": "Usability"}
+{"m": "RAND3", "g": 207, "out": "Usability", "pred": "Usability"}
+{"m": "RAND3", "g": 265, "out": "Performance", "pred": "Performance"}
+{"m": "RAND3", "g": 19, "out": "Performance", "pred": "Performance"}
+{"m": "RAND3", "g": 212, "out": "Usability", "pred": "Usability"}
+{"m": "RAND3", "g": 225, "out": "Availability", "pred": "Availability"}
+{"m": "RAND3", "g": 68, "out": "Security", "pred": "Security"}
+{"m": "RAND3", "g": 344, "out": "Look and feel", "pred": "Look and feel"}
+{"m": "RAND3", "g": 30, "out": "Scalability", "pred": "Scalability"}
+{"m": "RAND3", "g": 83, "out": "Security", "pred": "Security"}
+{"m": "RAND3", "g": 358, "out": "Availability", "pred": "Availability"}
+{"m": "RAND3", "g": 75, "out": "Performance", "pred": "Performance"}
+{"m": "RAND3", "g": 283, "out": "Usability", "pred": "Usability"}
+{"m": "RAND3", "g": 188, "out": "Security", "pred": "Security"}
+{"m": "RAND3", "g": 301, "out": "Look and feel", "pred": "Look and feel"}
+{"m": "RAND3", "g": 6, "out": "Usability", "pred": "Usability"}
+{"m": "RAND3", "g": 45, "out": "Performance", "pred": "Performance"}
+{"m": "RAND1", "g": 360, "out": "Scalability", "pred": "Scalability"}
+{"m": "RAND3", "g": 267, "out": "Operational", "pred": "Operational"}
+{"m": "RAND3", "g": 315, "out": "Availability", "pred": "Availability"}
+{"m": "RAND3", "g": 116, "out": "Availability", "pred": "Availability"}
+{"m": "SIM5", "g": 10, "out": "Look and feel", "pred": "Look and feel"}
+{"m": "RAND3", "g": 316, "out": "Operational", "pred": "Operational"}
+{"m": "SIM5", "g": 225, "out": "Scalability", "pred": "Scalability"}
+{"m": "SIM5", "g": 147, "out": "Usability", "pred": "Usability"}
+{"m": "RAND3", "g": 178, "out": "Security", "pred": "Security"}
+{"m": "SIM5", "g": 30, "out": "Scalability", "pred": "Scalability"}
+{"m": "SIM5", "g": 344, "out": "Look and feel", "pred": "Look and feel"}
+{"m": "SIM5", "g": 135, "out": "Legal", "pred": "Legal"}
+{"m": "RAND3", "g": 360, "out": "Operational", "pred": "Operational"}
+{"m": "SIM5", "g": 257, "out": "Look and feel", "pred": "Look and feel"}
+{"m": "SIM5", "g": 279, "out": "Availability", "pred": "Availability"}
+{"m": "SIM5", "g": 212, "out": "Usability", "pred": "Usability"}
+{"m": "SIM5", "g": 68, "out": "Security", "pred": "Security"}
+{"m": "SIM5", "g": 268, "out": "Operational", "pred": "Operational"}
+{"m": "SIM5", "g": 56, "out": "Operational", "pred": "Operational"}
+{"m": "SIM5", "g": 246, "out": "Performance", "pred": "Performance"}
+{"m": "SIM5", "g": 236, "out": "Operational", "pred": "Operational"}
+{"m": "SIM5", "g": 88, "out": "Security", "pred": "Security"}
+{"m": "SIM5", "g": 55, "out": "Operational", "pred": "Operational"}
+{"m": "RAND5", "g": 10, "out": "Look and feel", "pred": "Look and feel"}
+{"m": "RAND5", "g": 246, "out": "Usability", "pred": "Usability"}
+{"m": "RAND5", "g": 257, "out": "Usability", "pred": "Usability"}
+{"m": "RAND5", "g": 56, "out": "Availability", "pred": "Availability"}
+{"m": "SIM5", "g": 92, "out": "Operational", "pred": "Operational"}
+{"m": "RAND5", "g": 55, "out": "Availability", "pred": "Availability"}
+{"m": "SIM5", "g": 301, "out": "Look and feel", "pred": "Look and feel"}
+{"m": "RAND5", "g": 236, "out": "Performance", "pred": "Performance"}
+{"m": "SIM5", "g": 36, "out": "Usability", "pred": "Usability"}
+{"m": "RAND5", "g": 279, "out": "Availability", "pred": "Availability"}
+{"m": "SIM5", "g": 358, "out": "Operational", "pred": "Operational"}
+{"m": "RAND5", "g": 147, "out": "Look and feel", "pred": "Look and feel"}
+{"m": "RAND5", "g": 135, "out": "Security", "pred": "Security"}
+{"m": "RAND5", "g": 92, "out": "Security", "pred": "Security"}
+{"m": "SIM5", "g": 244, "out": "Security", "pred": "Security"}
+{"m": "RAND5", "g": 36, "out": "Usability", "pred": "Usability"}
+{"m": "RAND5", "g": 240, "out": "Usability", "pred": "Usability"}
+{"m": "RAND5", "g": 268, "out": "Availability", "pred": "Availability"}
+{"m": "SIM5", "g": 283, "out": "Usability", "pred": "Usability"}
+{"m": "SIM5", "g": 19, "out": "Performance", "pred": "Performance"}
+{"m": "RAND5", "g": 244, "out": "Usability", "pred": "Usability"}
+{"m": "RAND5", "g": 88, "out": "Usability", "pred": "Usability"}
+{"m": "RAND5", "g": 207, "out": "Usability", "pred": "Usability"}
+{"m": "RAND5", "g": 265, "out": "Performance", "pred": "Performance"}
+{"m": "RAND5", "g": 19, "out": "Performance", "pred": "Performance"}
+{"m": "RAND5", "g": 212, "out": "Usability", "pred": "Usability"}
+{"m": "RAND5", "g": 225, "out": "Scalability", "pred": "Scalability"}
+{"m": "RAND5", "g": 68, "out": "Security", "pred": "Security"}
+{"m": "RAND5", "g": 344, "out": "Look and feel", "pred": "Look and feel"}
+{"m": "RAND5", "g": 30, "out": "Scalability", "pred": "Scalability"}
+{"m": "RAND5", "g": 83, "out": "Security", "pred": "Security"}
+{"m": "RAND5", "g": 358, "out": "Usability", "pred": "Usability"}
+{"m": "RAND5", "g": 75, "out": "Performance", "pred": "Performance"}
+{"m": "SIM5", "g": 188, "out": "Security", "pred": "Security"}
+{"m": "RAND5", "g": 283, "out": "Usability", "pred": "Usability"}
+{"m": "RAND5", "g": 188, "out": "Security", "pred": "Security"}
+{"m": "SIM5", "g": 240, "out": "Usability", "pred": "Usability"}
+{"m": "RAND5", "g": 301, "out": "Look and feel", "pred": "Look and feel"}
+{"m": "RAND5", "g": 6, "out": "Usability", "pred": "Usability"}
+{"m": "RAND5", "g": 45, "out": "Performance", "pred": "Performance"}
+{"m": "RAND5", "g": 267, "out": "Performance", "pred": "Performance"}
+{"m": "RAND5", "g": 315, "out": "Look and feel", "pred": "Look and feel"}
+{"m": "RAND5", "g": 116, "out": "Availability", "pred": "Availability"}
+{"m": "SIM5", "g": 316, "out": "Fault tolerance", "pred": "Fault tolerance"}
+{"m": "SIM5", "g": 83, "out": "Security", "pred": "Security"}
+{"m": "RAND5", "g": 316, "out": "Fault tolerance", "pred": "Fault tolerance"}
+{"m": "SIM5", "g": 265, "out": "Performance", "pred": "Performance"}
+{"m": "SIM5", "g": 207, "out": "Usability", "pred": "Usability"}
+{"m": "RAND5", "g": 178, "out": "Security", "pred": "Security"}
+{"m": "SIM5", "g": 116, "out": "Availability", "pred": "Availability"}
+{"m": "SIM5", "g": 267, "out": "Operational", "pred": "Operational"}
+{"m": "SIM5", "g": 45, "out": "Performance", "pred": "Performance"}
+{"m": "SIM5", "g": 75, "out": "Performance", "pred": "Performance"}
+{"m": "SIM5", "g": 6, "out": "Usability", "pred": "Usability"}
+{"m": "RAND5", "g": 360, "out": "Scalability", "pred": "Scalability"}
+{"m": "SIM5", "g": 178, "out": "Operational", "pred": "Operational"}
+{"m": "SIM5", "g": 315, "out": "Operational", "pred": "Operational"}
+{"m": "SIM5", "g": 360, "out": "Scalability", "pred": "Scalability"}

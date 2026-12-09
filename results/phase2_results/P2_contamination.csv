@@ -1,0 +1,6 @@
+check,original,paraphrased,difference
+Classification ZS,0.501,0.4802,-0.0208
+Classification SIM5,0.738,0.6818,-0.0562
+Completion ROUGE-L (mean),0.1738,0.1647,-0.0091
+Completion ROUGE-L >= 0.5 (share),0.0326,0.0167,
+Completion ROUGE-L >= 0.9 (near-verbatim share),0.0,0.0,

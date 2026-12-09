@@ -1,0 +1,7 @@
+model,dataset,method,share_from_PROMISE
+Qwen2.5-7B,NFR-SO,UNION-SBD+,0.319
+Qwen2.5-7B,NFR-SO,SA-SBD+,0.325
+Qwen2.5-7B,PURE,UNION-SBD+,0.693
+Qwen2.5-7B,PURE,SA-SBD+,0.701
+Qwen2.5-7B,Issues,UNION-SBD+,0.184
+Qwen2.5-7B,Issues,SA-SBD+,0.22

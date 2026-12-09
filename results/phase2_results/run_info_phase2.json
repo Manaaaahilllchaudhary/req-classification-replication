@@ -1,0 +1,36 @@
+{
+ "model": "unsloth/Llama-3.2-3B-Instruct",
+ "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "cv_folds": 10,
+ "sec_methods": [
+  "RAND1",
+  "RAND3",
+  "RAND5",
+  "SIM3",
+  "SIM5",
+  "SIM-BAL",
+  "SIM-BAL-TFIDF"
+ ],
+ "mc_new": [
+  "TKC-EMB3",
+  "TKC-LLM3",
+  "TKC-LLM3x2",
+  "DEF-ZS",
+  "DEF-RAND5",
+  "DEF-SIM5"
+ ],
+ "osf_prompt_used": false,
+ "sec_n": 510,
+ "sec_files": [
+  "CPN.csv",
+  "GPS.csv",
+  "ePurse-selective.csv"
+ ]
+}

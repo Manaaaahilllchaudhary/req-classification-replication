@@ -1,0 +1,28 @@
+{
+ "model": "unsloth/Llama-3.2-3B-Instruct",
+ "embedding": "sentence-transformers/all-MiniLM-L6-v2",
+ "seeds": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "cv_folds": 10,
+ "bank_per_class": 20,
+ "methods": [
+  "RAND1",
+  "RAND3",
+  "RAND5",
+  "BAL-RAND",
+  "SIM3",
+  "SIM5",
+  "SIM-BAL",
+  "SIM-BAL-TFIDF"
+ ],
+ "calibrated": [
+  "RAND5",
+  "BAL-RAND",
+  "SIM-BAL"
+ ]
+}
